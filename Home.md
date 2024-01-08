@@ -29,13 +29,6 @@ Returns a string with the name of the type, like "string".
 For null returns "object" – this is an error in the language, it’s not actually an object.
 
 
- let obj1 = { name: 'John' };
-        let obj2 = { name: 'Jane' };
-
-        obj1 = null;
-
-        function createObjects() {
-            const obj1 = { name: 'John' };
-            const obj2 = { name: 'Jane' };
-            return [obj1, obj2];
-        }
+ // no error
+let message = "hello";
+message = 123456;
