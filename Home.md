@@ -1,4 +1,4 @@
-# # Data Types
+# Data Types
 
 here are 8 basic data types in JavaScript.
 
