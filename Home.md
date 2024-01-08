@@ -29,6 +29,6 @@ Returns a string with the name of the type, like "string".
 For null returns "object" – this is an error in the language, it’s not actually an object.
 
 
- // no error
-let message = "hello";
-message = 123456;
+        // no error
+        let message = "hello";
+        message = 123456;
