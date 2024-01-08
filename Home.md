@@ -32,3 +32,5 @@ For null returns "object" – this is an error in the language, it’s not actua
         // no error
         let message = "hello";
         message = 123456;
+
+alert( "not a number" / 2 ); // NaN, such division is erroneous
