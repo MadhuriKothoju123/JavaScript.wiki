@@ -27,3 +27,15 @@ The typeof operator allows us to see which type is stored in a variable.
 Usually used as typeof x, but typeof(x) is also possible.
 Returns a string with the name of the type, like "string".
 For null returns "object" – this is an error in the language, it’s not actually an object.
+
+
+ let obj1 = { name: 'John' };
+        let obj2 = { name: 'Jane' };
+
+        obj1 = null;
+
+        function createObjects() {
+            const obj1 = { name: 'John' };
+            const obj2 = { name: 'Jane' };
+            return [obj1, obj2];
+        }
