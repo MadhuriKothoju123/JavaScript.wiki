@@ -12,3 +12,5 @@ let welcome = (age < 18) ?
 
 welcome(); // Baby
 https://www.programiz.com/javascript/arrow-function
+
+Things You Should Avoid With Arrow Functions:
