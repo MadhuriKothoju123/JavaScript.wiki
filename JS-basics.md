@@ -36,5 +36,18 @@ alert( user.age ); // 30
 ##remove the property from object using  "Delete" Operator
 ``` java script
 delete user.age;
+console.log(user);
 ```
+##  multiword property key name must be quoted
+``` java script
+let user = {
+  name: "John",
+  age: 30,
+  "likes birds": true  // multiword property name must be quoted
+};
+```
+## [Square brackets] used when we use key other than single string word(special characters, numbers, multiword)
 
+```java script
+user["likes birds"] = true;
+```
