@@ -47,7 +47,82 @@ let user = {
 };
 ```
 ## [Square brackets] used when we use key other than single string word(special characters, numbers, multiword)
-
+* In short, there are no limitations on property names. They can be any strings or symbols (a special type for identifiers, to be covered later).
 ```java script
 user["likes birds"] = true;
+
+console.log(user["likes birds"];
+let fruit = prompt("Which fruit to buy?", "apple");
+
+let bag = {
+  [fruit]: 5, // the name of the property is taken from the variable fruit
+};
+
+alert( bag.apple );
 ```
+##[Property existence test, “in” operator]
+* using this we can get to know whether key is there or not in object
+```java script
+let obj = {
+  test: undefined
+};
+
+alert( obj.test ); // it's undefined, so - no such property?
+
+alert( "test" in obj ); // true, the property does exist!
+
+```
+## [The "for..in" loop]
+
+``` java script
+for (key in object) {
+  // executes the body for each key among object properties
+}
+
+let user = {
+  name: "John",
+  age: 30,
+  isAdmin: true
+};
+
+for (let key in user) {
+  // keys
+  alert( key );  // name, age, isAdmin
+  // values for the keys
+  alert( user[key] ); // John, 30, true
+}
+
+```
+## order of the properties in an object when we do for loop
+* As they are numbers, they go in ascending sorted order 
+```
+let codes = {
+  "49": "Germany",
+  "41": "Switzerland",
+  "44": "Great Britain",
+  // ..,
+  "1": "USA"
+};
+
+for (let code in codes) {
+  alert(code); // 1, 41, 44, 49
+}
+```
+*So, "49" is an integer property name, because when it’s transformed to an integer number and back, it’s still the same. But "+49" and "1.2" are not:
+* …On the other hand, if the keys are non-integer, then they are listed in the creation order, for instance:
+```java script
+let user = {
+  name: "John",
+  surname: "Smith"
+};
+user.age = 25; // add one more
+
+// non-integer properties are listed in the creation order
+for (let prop in user) {
+  alert( prop ); // name, surname, age
+}
+```
+![image](https://github.com/user-attachments/assets/d4d7956b-7e15-4e52-a902-2bb2e73692c0)
+
+![image](https://github.com/user-attachments/assets/831a42a5-2915-479d-9675-5636292e67b7)
+
