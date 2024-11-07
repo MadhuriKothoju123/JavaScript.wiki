@@ -126,3 +126,5 @@ for (let prop in user) {
 
 ![image](https://github.com/user-attachments/assets/831a42a5-2915-479d-9675-5636292e67b7)
 
+##typeOf
+* know the type of the Data variable
