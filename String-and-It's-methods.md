@@ -1,3 +1,5 @@
+
+***
 # String immutable
 
 ## 2 ways of declaring string
@@ -37,13 +39,16 @@ console.log(greeting.concat(" ", "World")); // "Hello World"
 * includes(searchString, position): Checks if a string contains a specified substring.
 ``` java script
 console.log("Hello World".includes("World")); // true
+console.log( "Widget".includes("id") ); // true
+console.log( "Widget".includes("id", 1) ); // false, from position 3 there is no "id"
+
 ```
-### endsWith(searchString, length)
+### endsWith(searchString)
 * endsWith(searchString, length): Checks if a string ends with a specified substring.
 ```java script
 console.log("Hello World".endsWith("World")); // true
 ```
-### startsWith(searchString, position):
+### startsWith(searchString):
 * startsWith(searchString, position): Checks if a string starts with a specified substring.
 ``` java script
 console.log("Hello World".startsWith("Hello")); // true
@@ -54,13 +59,30 @@ console.log("Hello World".startsWith("Hello")); // true
 ``` java script
 console.log("Hello World".indexOf("o")); // 4
 ```
-###lastIndexOf(searchString, position)
+### lastIndexOf(searchString, position)
 
 ``` java script
 * lastIndexOf(searchString, position): Returns the index of the last occurrence of a substring.
 console.log("Hello World".lastIndexOf("o")); // 7
 
 ```
+
+## String Manipulation Methods
+### slice(start, end)
+*slice(start, end): Extracts a section of a string and returns it as a new string.
+``` java script
+console.log("Hello World".slice(0, 5)); // "Hello"
+```
+### substring(start, end)
+* substring(start, end): Similar to slice, but does not accept negative indexes.
+``` java script
+console.log("Hello World".substring(0, 5)); 
+```
+* If you see in below example we the substring method is returning nothing, and slice is returning entire string again
+![image](https://github.com/user-attachments/assets/f6c013d5-4e04-469b-86db-2feb4be39726)
+
+``` java script 
+
 
 
 
