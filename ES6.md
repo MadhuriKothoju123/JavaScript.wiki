@@ -1,4 +1,45 @@
-# Let and cost
+# Hoisting
+* function and variable declarations to the top of their respective scope before executing the code
+## Section 1: Code Before Execution
+``` java script
+console.log(greet());      // ?
+console.log(myVar);        // ?
+console.log(myLet);        // ?
+
+function greet() {
+    return "Hello!";
+}
+
+var myVar = "I am var";
+let myLet = "I am let";
+
+```
+## Section 2: After Hoisting (How JavaScript "Sees" the Code)
+
+``` java script
+// Hoisted function declaration
+function greet() {
+    return "Hello!";
+}
+
+// Hoisted `var` declaration (initialized to undefined)
+var myVar;
+
+// `let` declaration is hoisted but in Temporal Dead Zone (TDZ)
+let myLet;
+
+// Now, the code executes as if it's written in this order:
+
+console.log(greet());      // Output: Hello!
+console.log(myVar);        // Output: undefined (var is hoisted but uninitialized)
+console.log(myLet);        // Error: Cannot access 'myLet' before initialization
+
+myVar = "I am var";
+myLet = "I am let";
+
+```
+
+# var, Let and cost
 * variables declared with **var** are functional scoped and global scoped.
 * Variables declared with var are hoisted to the top of their scope, meaning they’re moved to the top during runtime, though they remain undefined until assigned. this leads to unexpected bugs
 * variables declared with **Let and const** are functional and block and global scoped.
