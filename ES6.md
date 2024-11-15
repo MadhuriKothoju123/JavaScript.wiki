@@ -56,3 +56,6 @@ console.log(window.globalVar); // Output: I am a global var (in browser)
 * The Temporal Dead Zone (TDZ) is a behavior in JavaScript where variables declared with let and const are technically "hoisted"
  but cannot be accessed until the line in the code where they are initialized. 
 If you try to access them before they’re declared, it throws a ReferenceError.
+
+* Lexical Scope: Defines how variable access is structured in your code. Variables are accessible where they are written.
+* Closure: Allows functions to retain access to variables in their lexical scope, even after the outer function has finished execution.
