@@ -59,3 +59,9 @@ If you try to access them before they’re declared, it throws a ReferenceError.
 
 * Lexical Scope: Defines how variable access is structured in your code. Variables are accessible where they are written.
 * Closure: Allows functions to retain access to variables in their lexical scope, even after the outer function has finished execution.
+
+# Arrow functions
+*  more concise syntax for writing functions in JavaScript.
+*  Arrow functions do not have their own this context, arguments, or prototype
+
+
