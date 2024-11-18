@@ -82,4 +82,7 @@ https://javascript.info/operators
 # Break and continue:
 ![image](https://github.com/user-attachments/assets/ce0358db-625e-4139-a1d8-8c2969b450b3)
 
+* Use switch: When handling multiple discrete, predictable values.
+* Use if-else: When dealing with ranges, comparisons, or dynamic conditions.
+
 
