@@ -79,3 +79,7 @@ Exponentiation **
 
 https://javascript.info/operators
 
+# Break and continue:
+![image](https://github.com/user-attachments/assets/ce0358db-625e-4139-a1d8-8c2969b450b3)
+
+
