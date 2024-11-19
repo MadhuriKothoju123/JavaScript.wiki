@@ -67,5 +67,37 @@ If you try to access them before they’re declared, it throws a ReferenceError.
 * Lexical this: Inherits this from the enclosing scope, reducing confusion and errors.
 * No arguments: Encourages rest parameters, which are more explicit and less error-prone.
 * Better Suitability for Functional Programming: Concise and predictable, ideal for callbacks and higher-order functions.
+# Default parameter
+``` java script
+function greet(name = "Guest") {
+  console.log(`Hello, ${name}!`);
+}
+greet(); // Hello, Guest!
+```
+# Destructuring
+``` java script
+const person = { name: "John", age: 30 };
+const { name, age } = person;
+console.log(name); // John
+```
+# Template Literals
+``` java script
+const name = "Alice";
+console.log(`Hello, ${name}!`);
+```
+
+# Error Handling
+* Manage runtime errors using try-catch.
+``` java script
+try {
+  let result = 10 / 0;
+  if (result === Infinity) throw "Cannot divide by zero!";
+} catch (error) {
+  console.log("Error:", error);
+} finally {
+  console.log("Execution complete!");
+}
+```
+
 
 
