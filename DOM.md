@@ -80,6 +80,66 @@ button.addEventListener('click', () => {
 </html>
 ```
 ![image](https://github.com/user-attachments/assets/a55de728-c226-41a3-bf81-e4dc5258d750)
+# Difference between getElementsByTagName and querySelectorAll
+``` java script
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Live Collection Example</title>
+</head>
+<body>
+  <div>First div</div>
+  <div>Second div</div>
+  <button id="addDiv">Add a new div</button>
+  <script>
+    // Select all <div> elements
+    const divs = document.getElementsByTagName('div');
+    console.log(divs.length); // Outputs: 2
+
+    // Add a new <div> dynamically to the DOM
+    document.getElementById('addDiv').addEventListener('click', () => {
+      const newDiv = document.createElement('div');
+      newDiv.textContent = 'New div';
+      document.body.appendChild(newDiv);
+
+      // The live collection is automatically updated
+      console.log(divs.length); // Outputs: Updated count of <div> elements
+    });
+  </script>
+</body>
+</html>
+```
+``` java script
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Static Collection Example</title>
+</head>
+<body>
+  <div class="item">First item</div>
+  <div class="item">Second item</div>
+  <button id="addItem">Add new item</button>
+  <script>
+    // Select all elements with the class "item"
+    const items = document.querySelectorAll('.item');
+    console.log(items.length); // Outputs: 2
+
+    // Add a new <div> dynamically to the DOM
+    document.getElementById('addItem').addEventListener('click', () => {
+      const newItem = document.createElement('div');
+      newItem.className = 'item';
+      newItem.textContent = 'New item';
+      document.body.appendChild(newItem);
+
+      // The static NodeList is NOT updated automatically
+      console.log(items.length); // Still outputs: 2
+    });
+  </script>
+</body>
+</html>
+```
+![image](https://github.com/user-attachments/assets/711e7675-ecc9-48e6-a6f0-04b5bccc2fcf)
+![image](https://github.com/user-attachments/assets/f81d2642-a6e1-4a5f-8f1e-e07d7fcdd18e)
 
 
 # querySelector and querySelectorAll
