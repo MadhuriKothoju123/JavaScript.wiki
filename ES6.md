@@ -40,6 +40,8 @@ myLet = "I am let";
 ```
 
 # var, Let and cost
+![image](https://github.com/user-attachments/assets/baa7d34b-8c88-40f7-a0d1-d452619c1c91)
+
 * variables declared with **var** are functional scoped and global scoped.
 * Variables declared with var are hoisted to the top of their scope, meaning they’re moved to the top during runtime, though they remain undefined until assigned. this leads to unexpected bugs
 * variables declared with **Let and const** are functional and block and global scoped.
