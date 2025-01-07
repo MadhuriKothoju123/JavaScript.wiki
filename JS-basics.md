@@ -3,6 +3,29 @@
 ![image](https://github.com/user-attachments/assets/9b957d64-7ede-4f93-9915-c471ed0146f4)
 
 ![image](https://github.com/user-attachments/assets/40dc47fe-1f85-451e-ad9c-5856eeb811f2)
+# Pure Functions and Immutability
+* Pure Functions 
+* A pure function is a function that Always returns the same output for the same input.
+
+* Immutability refers to the concept where an object’s state cannot be modified after it is created.
+ Instead of changing the original object, a new object is created with the updated values.
+ This concept is widely used in functional programming to avoid side effects and make functions predictable.
+
+``` java script
+function add(a, b) {
+    return a + b;
+}
+console.log(add(2, 3)); // 5
+
+let count = 0;
+function increment() {
+    count += 1;
+    return count;
+}
+console.log(increment()); // Output depends on external `count`
+
+
+```
 
 
 # objects
