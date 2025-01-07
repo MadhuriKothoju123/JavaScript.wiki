@@ -13,6 +13,7 @@ function higherOrderFunction(callback, value) {
 }
 
 console.log(higherOrderFunction(greet, 'John')); // "Hello, John!"
+
 ```
 ``` java script
 function counter() {
